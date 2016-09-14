@@ -1,6 +1,4 @@
-# Tele op
-
-To control the youBot with a keyboard:
+# Startup the youBot:
 
 1. Connect the battery or wall charger to the youBot.
 
@@ -10,14 +8,18 @@ To control the youBot with a keyboard:
 
 4. Press the on/off button for approx 5 sec untill the message motors is on appears, then release the button.
 
-5. Start the ROS master (in our case on the youBot)
+# Tele op
+
+To control the youBot with a keyboard:
+
+1. Start the ROS master (in our case on the youBot)
 
 `roscore`
 
-6. Start the youbot driver ROS interface (in our case on the youBot):
+2. Start the youbot driver ROS interface (in our case on the youBot):
 
 `rosrun youbot_driver_ros_interface youbot_driver_ros_interface`
 
-7. Start the youbot keyboard teleop programm (on youBot or remotely connected laptop):
+3. Start the youbot keyboard teleop programm (on youBot or remotely connected laptop):
 
 `rosrun youbot_driver_ros_interface youbot_keyboard_teleop.py`
