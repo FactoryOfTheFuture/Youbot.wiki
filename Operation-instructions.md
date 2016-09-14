@@ -2,7 +2,8 @@
 
 To control the youBot with a keyboard:
 
-1. First start the roscore (in our case on the youBot)
+1. First start the ROS master (in our case on the youBot)
+
 `roscore`
 
 2. start the youbot driver ROS interface (in our case on the youBot):
