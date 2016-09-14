@@ -1,6 +1,9 @@
-1. install ubuntu 14.04 lts on the youbot via USB
-2. install ros indigo full desktop
-3. create ros catkin workspace
+1. install ubuntu 14.04 LTS on the youBot via USB (e.g. UNetbootin)
+2. install ROS indigo full desktop [Installation instructions](http://wiki.ros.org/indigo/Installation/Ubuntu)
+3. create ROS catkin workspace [Instructions](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 4. install youbot drivers [Link](http://www.youbot-store.com/wiki/index.php/Youbot_driver#Ubuntu_with_ROS_Indigo)
-5. install youbot ros wrapper
-6. clone this github [youbot applications](https://github.com/youbot/youbot_applications)
+5. install youbot ROS package [Installation instruction](http://www.youbot-store.com/wiki/index.php/ROS_Wrapper#ROS_Indigo)
+6. clone this github:
+`git clone https://github.com/FactoryOfTheFuture/youBot.git`
+7. make the workspace:
+`catkin_make`
