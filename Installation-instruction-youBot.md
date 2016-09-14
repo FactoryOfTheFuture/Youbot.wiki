@@ -17,9 +17,7 @@ This installation instruction only applies for the youBot.
 [Installation instruction](http://www.youbot-store.com/wiki/index.php/ROS_Wrapper#ROS_Indigo)
 
 6. clone this github:
-
 `git clone https://github.com/FactoryOfTheFuture/youBot.git`
 
 7. make the workspace:
-
 `catkin_make`
