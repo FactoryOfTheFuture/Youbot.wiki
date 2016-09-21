@@ -21,3 +21,6 @@ This installation instruction only applies for the youBot.
 
 7. make the workspace:
 `catkin_make`
+
+8. install moveit
+`sudo apt-get install ros-indigo-moveit-full`
