@@ -19,6 +19,7 @@ To control the youBot with a keyboard:
 2. Start the youbot driver ROS interface (in our case on the youBot):
 
 `rosrun youbot_driver_ros_interface youbot_driver_ros_interface`
+`# replace rosrun with roslaunch`
 
 3. Start the youbot keyboard teleop programm (on youBot or remotely connected laptop):
 
