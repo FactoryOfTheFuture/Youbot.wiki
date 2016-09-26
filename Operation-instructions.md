@@ -18,9 +18,29 @@ To control the youBot with a keyboard:
 
 2. Start the youbot driver ROS interface (in our case on the youBot):
 
-`rosrun youbot_driver_ros_interface youbot_driver_ros_interface`
-`# replace rosrun with roslaunch`
+`roslaunch youbot_driver_ros_interface youbot.launch`
+
 
 3. Start the youbot keyboard teleop programm (on youBot or remotely connected laptop):
 
 `rosrun youbot_driver_ros_interface youbot_keyboard_teleop.py`
+
+## Arm tele op
+
+To startup the arm the following sequence must be done:
+
+1. enable the power on the motors (see start up youbot)
+
+2. start roscore is it doesnt't run already
+
+`roscore`
+
+3. Start the youbot driver ros interface if it doesn't run already
+
+`roslaunch youbot_driver_ros_interface youbot.launch`
+
+3. Start the youbot keyboard teleop programm (on youBot or remotely connected laptop):
+
+4. Start youbot arm interface
+
+`rosrun youbot_driver_ros_interface youbot_arm.py`
