@@ -22,5 +22,6 @@ This installation instruction only applies for the youBot.
 7. make the workspace:
 `catkin_make`
 
-8. install moveit
+8. install ros packages
 `sudo apt-get install ros-indigo-moveit-full`
+`sudo apt-get install ros-indigo-hokuyo-node`
