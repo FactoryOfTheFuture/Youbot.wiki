@@ -23,5 +23,6 @@ This installation instruction only applies for the youBot.
 `catkin_make`
 
 8. install ros packages
-`sudo apt-get install ros-indigo-moveit-full`
 `sudo apt-get install ros-indigo-hokuyo-node`
+
+9. to install laser scanners follow this [Link](http://wiki.ros.org/hokuyo_node/Tutorials/UsingTheHokuyoNode)
