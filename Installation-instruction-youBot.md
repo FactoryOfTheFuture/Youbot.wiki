@@ -26,3 +26,5 @@ This installation instruction only applies for the youBot.
 `sudo apt-get install ros-indigo-hokuyo-node`
 
 9. to install laser scanners follow this [Link](http://wiki.ros.org/hokuyo_node/Tutorials/UsingTheHokuyoNode)
+
+10. to install the slaw simple IK follow this [Link](https://github.com/smARTLab-liv/slaw_youbot_arm_navigation)
