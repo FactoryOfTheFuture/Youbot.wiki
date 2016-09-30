@@ -1,4 +1,4 @@
-Hieronder wordt kort puntsgewijs beschreven waarom keuzes zijn gemaakt bij het aanpassen van de standaard aangeleverde KUKA youBot. 
+_**Hieronder wordt kort puntsgewijs beschreven waarom keuzes zijn gemaakt bij het aanpassen van de standaard aangeleverde KUKA youBot. **_
 
 * VERPLAATSEN ARM TOV youBot
 
