@@ -2,7 +2,7 @@
 
 * VERPLAATSEN ARM TOV youBot
 
-Een eis is dat de KUKA arm objecten verticaal kan oppakken buiten het frame van de youBot op een hoogte van 15cm. De arm kan dit echter op de originele positie maar net (~2cm buiten youBot). Daarom is er voor gekozen om de KUKA arm door middel van een plaat te gaan verplaatsen naar een andere positie tov de youBot. Hierbij is gekozen om de originele plaat welke geleverd kan worden bij KUKA over te tekenen en aan te passen. Hierbij wordt de arm gemonteerd boven een wiel van de youBot, waardoor er 270 graden buiten de robot objecten gepakt kunnen worden. De overige ruimte van de plaat wordt gebruikt om een grafische kaart, noodstop en aflegplaat te monteren.
+Een eis is dat de KUKA arm objecten verticaal kan oppakken buiten het frame van de youBot op een hoogte van 15cm. De arm kan dit echter op de originele positie maar net (~2cm buiten youBot). Daarom is er voor gekozen om de KUKA arm door middel van een plaat te gaan verplaatsen naar een andere positie tov de youBot. Hierbij is gekozen om de originele plaat welke geleverd kan worden bij KUKA over te tekenen en aan te passen. Hierbij wordt de arm gemonteerd boven een wiel van de youBot, waardoor er 270 graden buiten de robot objecten gepakt kunnen worden. De overige ruimte van de plaat wordt gebruikt om een grafische kaart (Jetson TX1), noodstop en aflegplaat te monteren.
 
 Er is gekozen om de grafische kaart achter op de BasePlate te monteren zo ver mogelijk buiten het bereik van de KUKA arm. 
 
@@ -17,4 +17,4 @@ Er is onderzocht waar andere robots bij robocup@work hun lasers bevestigd hebben
 
 De 2 aangeleverde lasers zijn met een zelf ontworpen beugel diagonaal tov elkaar boven een wiel geplaatst. Door de lasers ondersteboven te plaatsen kan er onder de 15cm gemeten worden. Er zijn uitsparingen gemaakt in de BasePlate waardoor de laser binnen het frame van de youBot valt. In de beugels zijn slobgaten verwerkt waardoor de laser in hoogte te verstellen is. hierdoor kan er gebruik worden gemaakt van de maximale kijkhoek van de laser. Om ook eventueel de andere voorgeschreven laser te kunnen gebruiken in daarvoor een 2e beugel ontworpen welke op de zelfde plaats gemonteerd kan worden.
 
-
+Voor een afbeelding van het ontwerp zie homepage wikki.
