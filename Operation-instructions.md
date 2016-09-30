@@ -47,7 +47,7 @@ To startup the arm the following sequence must be done:
 3. Start the youbot driver ros interface if it doesn't run already  
 `$ roslaunch youbot_driver_ros_interface youbot.launch`  
 
-(If there's an error about slaves that are not connected it probably means that the arm is not ON)
+(If there's an error about slaves that are not connected it probably means that the arm is not ON)  
 
 4. Start the youbot inverse arm kinematics:    
 `$ roslaunch slaw_youbot_arm_navigation_utils slaw_arm_navigation.launch`  
