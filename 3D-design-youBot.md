@@ -6,7 +6,7 @@ Een eis is dat de KUKA arm objecten verticaal kan oppakken buiten het frame van 
 
 Er is gekozen om de grafische kaart achter op de BasePlate te monteren zo ver mogelijk buiten het bereik van de KUKA arm. 
 
-Tijdens de wedstrijd van robocup@work moeten verschillende objecten verplaats worden op het parcours. Daarbij mogen objecten tijdelijk op de robot geplaatst worden. Er is gekozen om een aflegplaat over de grafische kaart te monteren waardoor er optimaal gebruik gemaakt kan worden van de oppervlakte van de youBot. Hierbij is een hoogte van 60mm aangehouden om voldoende air flow voor de grafische kaart te houden. Achter in de aflegplaat is een uitsparing gemaakt voor de WiFi antenne van de grafische kaart om storing te voorkomen. De noodstop is onder de aflegplaat gemonteerd waarbij deze het minst in de weg zit om objecten weg te leggen. 
+Tijdens de wedstrijd van robocup@work moeten verschillende objecten verplaats worden op het parcours. Daarbij mogen objecten tijdelijk op de robot geplaatst worden. Er is gekozen om een aflegplaat over de grafische kaart te monteren waardoor er optimaal gebruik gemaakt kan worden van de oppervlakte van de youBot. Hierbij is een hoogte van 60mm aangehouden om voldoende air flow voor de grafische kaart te houden. Achter in de aflegplaat is een uitsparing gemaakt voor de WiFi antenne van de grafische kaart om storing te voorkomen. De noodstop is onder de aflegplaat gemonteerd waarbij deze het minst in de weg zit om objecten weg te leggen. De drukknop van de noodstop komt door de aflegplaat waardoor deze altijd binnen handbereik is.
 
 
 * PLAATS MONTEREN LASERS:
