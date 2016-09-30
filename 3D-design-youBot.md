@@ -1,6 +1,6 @@
 **_Hieronder wordt kort puntsgewijs beschreven waarom keuzes zijn gemaakt bij het aanpassen van de standaard aangeleverde KUKA youBot._**
 
-* VERPLAATSEN ARM TOV youBot
+* VERPLAATSEN ARM TOV YOUBOT
 
 Een eis is dat de KUKA arm objecten verticaal kan oppakken buiten het frame van de youBot op een hoogte van 15cm. De arm kan dit echter op de originele positie maar net (~2cm buiten youBot). Daarom is er voor gekozen om de KUKA arm door middel van een plaat te gaan verplaatsen naar een andere positie tov de youBot. Hierbij is gekozen om de originele plaat welke geleverd kan worden bij KUKA over te tekenen en aan te passen. Hierbij wordt de arm gemonteerd boven een wiel van de youBot, waardoor er 270 graden buiten de robot objecten gepakt kunnen worden. De overige ruimte van de plaat wordt gebruikt om een grafische kaart (Jetson TX1), noodstop en aflegplaat te monteren.
 
