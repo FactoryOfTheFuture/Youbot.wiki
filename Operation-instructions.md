@@ -12,13 +12,13 @@
 
 To control the youBot with a keyboard:
 
-1. Start the ROS master (in our case on the youBot)
+1. Start the ROS master (in our case on the youBot)  
 `$ roscore`
 
-2. Start the youbot driver ROS interface (in our case on the youBot):
+2. Start the youbot driver ROS interface (in our case on the youBot):  
 `$ roslaunch youbot_driver_ros_interface youbot.launch`
 
-3. Start the youbot keyboard teleop programm (on youBot or remotely connected laptop):
+3. Start the youbot keyboard teleop programm (on youBot or remotely connected laptop):  
 `$ rosrun youbot_driver_ros_interface youbot_keyboard_teleop.py`
 
 ## Arm tele op
@@ -26,15 +26,15 @@ To control the youBot with a keyboard:
 To startup the arm the following sequence must be done:
 
 1. enable the power on the motors (see start up youbot)
-2. start roscore is it doesnt't run already
+2. start roscore is it doesnt't run already  
 `$ roscore`
 
-3. Start the youbot driver ros interface if it doesn't run already
+3. Start the youbot driver ros interface if it doesn't run already  
 `$ roslaunch youbot_driver_ros_interface youbot.launch`
 
 4. Start the youbot keyboard teleop programm (on youBot or remotely connected laptop):
 
-5. Start youbot arm interface
+5. Start youbot arm interface  
 `$ rosrun youbot_driver_ros_interface youbot_arm.py`
 
 ## Inverse Arm Kinematics
@@ -42,16 +42,16 @@ To startup the arm the following sequence must be done:
 To startup the arm the following sequence must be done:
 
 1. enable the power on the motors (see start up youbot)
-2. start roscore is it doesnt't run already
+2. start roscore is it doesnt't run already  
 `$ roscore`
-3. Start the youbot driver ros interface if it doesn't run already
+3. Start the youbot driver ros interface if it doesn't run already  
 `$ roslaunch youbot_driver_ros_interface youbot.launch`
 (If there's an error about slaves that are not connected it probably means that the arm is not ON)
-4. Start the youbot inverse arm kinematics:
+4. Start the youbot inverse arm kinematics:  
 '$ roslaunch slaw_youbot_arm_navigation_utils slaw_arm_navigation.launch'
 
-5. Tuck and untuck the arm with the following comments:
-`$ rosservice call /untuck_arm`
+5. Tuck and untuck the arm with the following comments:  
+`$ rosservice call /untuck_arm`  
 `$ rosservice call /tuck_arm`
 
 5. Set waypoints for the arm with the following comment:
