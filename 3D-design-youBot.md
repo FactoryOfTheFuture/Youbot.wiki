@@ -2,7 +2,11 @@ Hieronder wordt kort puntsgewijs beschreven waarom keuzes zijn gemaakt bij het a
 
 * VERPLAATSEN ARM TOV youBot
 
-Een eis is dat de KUKA arm objecten verticaal kan oppakken buiten het frame van de youBot op een hoogte van 15cm. De arm kan dit echter op de originele plaats maar net. 
+Een eis is dat de KUKA arm objecten verticaal kan oppakken buiten het frame van de youBot op een hoogte van 15cm. De arm kan dit echter op de originele plaats maar net (~2cm buiten youBot). Daarom is er voor gekozen om de KUKA arm met een plaat te gaan verplaatsen naar een andere positie tov de youBot. Hierbij is gekozen om de originele plaat welke geleverd kan worden bij KUKA over te tekenen en aan te passen. Hierbij wordt de arm gemonteerd boven een wiel van de youBot, waardoor er 270 graden buiten de robot objecten gepakt kunnen worden. De overige ruimte van de plaat wordt gebruikt om een grafische kaart, noodstop en aflegplaat te monteren. 
+
+Er is gekozen om de grafische kaart achter op de BasePlate te monteren zo ver mogelijk buiten het bereik van de KUKA arm. 
+
+Tijdens de wedstrijd van robocup@work moeten verschillende objecten verplaats worden op het parcours. Daarbij mogen objecten tijdelijk op de robot geplaatst worden. Er is gekozen om een aflegplaat over de grafische kaart te monteren waardoor er optimaal gebruik gemaakt kan worden van de oppervlakte van de youBot. Achter in de aflegplaat is een uitsparing gemaakt voor de WiFi antenne van de grafische kaart om storing te voorkomen. 
 
 
 * PLAATS MONTEREN LASERS:
