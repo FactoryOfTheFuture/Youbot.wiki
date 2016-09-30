@@ -38,6 +38,8 @@ To startup the arm the following sequence must be done:
 
 `roslaunch youbot_driver_ros_interface youbot.launch`
 
+(If there's an error about slaves that are not connected it probably means that the arm is not ON)
+
 3. Start the youbot keyboard teleop programm (on youBot or remotely connected laptop):
 
 4. Start youbot arm interface
@@ -46,7 +48,7 @@ To startup the arm the following sequence must be done:
 
 ## Inverse Arm Kinematics
 
-To startup the arm the following sequence must be done:
+To startup the arm for inverse arm kinematics the following sequence must be done:
 
 1. enable the power on the motors (see start up youbot)
 
@@ -57,8 +59,6 @@ To startup the arm the following sequence must be done:
 3. Start the youbot driver ros interface if it doesn't run already
 
 `roslaunch youbot_driver_ros_interface youbot.launch`
-
-(If there's an error about slaves that are not connected it probably means that the arm is not ON)
 
 3. Start the youbot inverse arm kinematics:
 
