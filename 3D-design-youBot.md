@@ -17,4 +17,4 @@ Er is onderzocht waar andere robots bij robocup@work hun lasers bevestigd hebben
 
 De 2 aangeleverde lasers zijn met een zelf ontworpen beugel diagonaal tov elkaar boven een wiel geplaatst. Door de lasers ondersteboven te plaatsen kan er onder de 15cm gemeten worden. Er zijn uitsparingen gemaakt in de BasePlate waardoor de laser binnen het frame van de youBot valt. In de beugels zijn slobgaten verwerkt waardoor de laser in hoogte te verstellen is. hierdoor kan er gebruik worden gemaakt van de maximale kijkhoek van de laser. Om ook eventueel de andere voorgeschreven laser te kunnen gebruiken in daarvoor een 2e beugel ontworpen welke op de zelfde plaats gemonteerd kan worden.
 
-Voor een afbeelding van het ontwerp zie homepage wikki.
+Voor een afbeelding van het ontwerp zie [homepage wiki](https://github.com/FactoryOfTheFuture/youBot/wiki).
