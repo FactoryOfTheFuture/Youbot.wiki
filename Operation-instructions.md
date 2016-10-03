@@ -8,7 +8,7 @@
 
 4. Press the on/off button for approx 5 sec untill the message motors is on appears, then release the button.
 
-# Tele op
+# Driving tele op
 
 To control the youBot with a keyboard:
 
@@ -30,11 +30,10 @@ To startup the arm the following sequence must be done:
 `$ roscore`
 
 3. Start the youbot driver ros interface if it doesn't run already  
-`$ roslaunch youbot_driver_ros_interface youbot.launch`
-
-4. Start the youbot keyboard teleop programm (on youBot or remotely connected laptop):
-
-5. Start youbot arm interface  
+`$ roslaunch youbot_driver_ros_interface youbot.launch`  
+(If there's an error about slaves that are not connected it probably means that the arm is not ON)
+  
+4. Start youbot arm interface  
 `$ rosrun youbot_driver_ros_interface youbot_arm.py`
 
 ## Inverse Arm Kinematics
