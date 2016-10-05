@@ -56,4 +56,4 @@ To startup the arm the following sequence must be done:
 
 6. Set waypoints for the arm with the following comment:  
 `$ rosservice call /move_arm_ik tabtab`  
-(the position of the gripper point can be typed in with x,y,z coordinates. left or right needs to be typed in by 'side' velocity control can be set to 'true' to control the velocity instead of as fast as possible)
+(the position of the gripper point can be typed in with x,y,z coordinates. left or right needs to be typed in by 'side:'. velocity control can be set to 'true' to control the velocity instead of as fast as possible)
