@@ -16,7 +16,7 @@ To control the youBot with a keyboard:
 `$ roscore`
 
 2. Start the youbot driver ROS interface (in our case on the youBot):  
-`$ roslaunch youbot_driver_ros_interface youbot.launch`
+`$ roslaunch youbot_driver_ros_interface youbot_driver.launch`
 
 3. Start the youbot keyboard teleop programm (on youBot or remotely connected laptop):  
 `$ rosrun youbot_driver_ros_interface youbot_keyboard_teleop.py`
@@ -30,11 +30,11 @@ To startup the arm the following sequence must be done:
 `$ roscore`
 
 3. Start the youbot driver ros interface if it doesn't run already  
-`$ roslaunch youbot_driver_ros_interface youbot.launch`  
+`$ roslaunch youbot_driver_ros_interface youbot_driver.launch`  
 (If there's an error about slaves that are not connected it probably means that the arm is not ON)
   
 4. Start youbot arm interface  
-`$ rosrun youbot_driver_ros_interface youbot_arm.py`
+`$ rosrun youbot_driver_ros_interface youbot_arm_test`
 
 ## Inverse Arm Kinematics
 
@@ -44,7 +44,7 @@ To startup the arm the following sequence must be done:
 2. start roscore is it doesnt't run already  
 `$ roscore`
 3. Start the youbot driver ros interface if it doesn't run already  
-`$ roslaunch youbot_driver_ros_interface youbot.launch`  
+`$ roslaunch youbot_driver_ros_interface youbot_driver.launch`  
 (If there's an error about slaves that are not connected it probably means that the arm is not ON)  
 
 4. Start the youbot inverse arm kinematics:    
