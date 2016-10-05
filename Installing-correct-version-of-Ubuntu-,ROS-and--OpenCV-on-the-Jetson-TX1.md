@@ -1,4 +1,4 @@
-1. Download the correct version of Jetpack 2.1 for L4T on a host PC(This is the PC that is used for flashing the Jetson TX1)
+1. Download the correct version of Jetpack 2.1 for L4T on a host PC (This is the PC that is used for flashing the Jetson TX1)
 Link: https://developer.nvidia.com/embedded/jetpack-2_1
 
 2. Use the following link for flashing the TX1 (follow the complete guide): 
