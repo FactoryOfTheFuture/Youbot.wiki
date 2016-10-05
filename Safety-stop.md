@@ -8,3 +8,6 @@ With an eye on the possibility of a jetson or other embedded computer, there is 
 
 Information about the connection of the safe stop can be found at the following link:
 http://www.youbot-store.com/wiki/index.php/Soft_Stop
+
+
+![emergency stop circuit](https://github.com/FactoryOfTheFuture/Technical_drawings/blob/master/emergency%20electric%20circuit.jpg)
