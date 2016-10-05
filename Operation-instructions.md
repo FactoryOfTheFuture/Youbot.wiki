@@ -1,6 +1,6 @@
 # Startup the youBot:
 
-1. Connect the battery or wall charger to the youBot.
+1. Connect the battery or wall charger to the youBot and set the YouBot in [embryo position](http://www.youbot-store.com/wiki/index.php/Move_the_arm_in_startup_(embryo)_position)
 
 2. Press the on/off button untill the youBot starts.
 
