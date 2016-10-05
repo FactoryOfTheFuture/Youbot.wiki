@@ -56,4 +56,4 @@ To startup the arm the following sequence must be done:
 
 6. Set waypoints for the arm with the following comment:
 
-'????'
+'$ rosservice call /move_arm_ik tabtab'
