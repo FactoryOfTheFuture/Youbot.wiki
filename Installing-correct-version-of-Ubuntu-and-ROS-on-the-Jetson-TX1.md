@@ -10,6 +10,3 @@ http://wiki.ros.org/indigo/Installation/UbuntuARM
 4. Test the installion of ROS with the tutorials in to following link:
 http://wiki.ros.org/ROS/Tutorials
 
-5. Install/check if the correct version of OpenCV is on the Jetson TX1
-
-
