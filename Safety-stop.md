@@ -7,7 +7,7 @@ The soft stop is embedded in the motor controller and arm. When this stop is ena
 With an eye on the possibility of a jetson or other embedded computer, there is chosen to use the soft stop as emergency stop. A hard stop will shut down the embedded computer and can cause possible problems to the software of the computer. 
 
 Information about the connection of the safe stop can be found at the following link:
-http://www.youbot-store.com/wiki/index.php/Soft_Stop
+http://www.youbot-store.com/wiki/index.php/Soft_Stop  
 
 
 Below is a figure how the emergency stop with normally closed breakers is connected to the safe stop connection on the arm and the motor controller. The line collers represents the coller of the cables. 
