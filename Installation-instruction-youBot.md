@@ -4,25 +4,25 @@ This installation instruction only applies for the youBot.
 [Download Ubuntu](http://releases.ubuntu.com/14.04/) 
 [Download UNetbootin](https://sourceforge.net/projects/unetbootin/)
 
-2. install ROS indigo full desktop 
+2. install ROS indigo full desktop   
 [Installation instructions](http://wiki.ros.org/indigo/Installation/Ubuntu)
 
-3. create ROS catkin workspace 
+3. create ROS catkin workspace   
 [Instructions](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 
-4. install youbot drivers 
+4. install youbot drivers   
 [Installation instruction](http://www.youbot-store.com/wiki/index.php/Youbot_driver#Ubuntu_with_ROS_Indigo)
 
 5. install youbot ROS package 
 [Installation instruction](http://www.youbot-store.com/wiki/index.php/ROS_Wrapper#ROS_Indigo)
 
-6. clone this github:
-`git clone https://github.com/FactoryOfTheFuture/youBot.git`
+6. clone this github:  
+`git clone --recursive https://github.com/FactoryOfTheFuture/youBot.git`
 
-7. make the workspace:
+7. make the workspace:  
 `catkin_make`
 
-8. install ros packages
+8. install ros packages  
 `sudo apt-get install ros-indigo-hokuyo-node`
 
 9. to install laser scanners follow this [Link](http://wiki.ros.org/hokuyo_node/Tutorials/UsingTheHokuyoNode)
