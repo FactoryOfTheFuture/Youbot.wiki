@@ -8,5 +8,7 @@ With an eye on the possibility of a jetson or other embedded computer, there is 
 
 Information about the connection of the safe stop can be found at the following link:
 http://www.youbot-store.com/wiki/index.php/Soft_Stop
+
+
 Below is a figure how the emergency stop with normally closed breakers is connected to the safe stop connection on the arm and the motor controller. The line collers represents the coller of the cables. 
 ![emergency stop circuit](https://github.com/FactoryOfTheFuture/Technical_drawings/blob/master/emergency%20electric%20circuit.jpg)
