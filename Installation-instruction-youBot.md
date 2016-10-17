@@ -30,3 +30,7 @@ This installation instruction only applies for the youBot.
 10. to install the slaw simple IK follow this [Link](https://github.com/smARTLab-liv/slaw_youbot_arm_navigation)
 
 11. to install youbot battery monitor follow this [Link](https://github.com/mas-group/youbot_diagnostics/tree/indigo-devel/youbot_battery_monitor)
+
+12. add user to dialout group  
+`$ sudo adduser <the user you want to add> dialout`  
+`$ sudo reboot`
