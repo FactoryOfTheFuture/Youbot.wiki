@@ -28,3 +28,5 @@ This installation instruction only applies for the youBot.
 9. to install laser scanners follow this [Link](http://wiki.ros.org/hokuyo_node/Tutorials/UsingTheHokuyoNode)
 
 10. to install the slaw simple IK follow this [Link](https://github.com/smARTLab-liv/slaw_youbot_arm_navigation)
+
+11. to install youbot battery monitor follow this [Link](https://github.com/mas-group/youbot_diagnostics/tree/indigo-devel/youbot_battery_monitor)
