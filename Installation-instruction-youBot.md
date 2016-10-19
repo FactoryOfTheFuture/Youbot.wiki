@@ -38,3 +38,5 @@ This installation instruction only applies for the youBot.
 12. add user to dialout group  
 `$ sudo adduser <the user you want to add> dialout`  
 `$ sudo reboot`
+
+13. install ps3 controller follow this [Link](http://wiki.ros.org/ps3joy?distro=indigo)
