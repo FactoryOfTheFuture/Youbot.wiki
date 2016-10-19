@@ -20,10 +20,14 @@ This installation instruction only applies for the youBot.
 `git clone --recursive https://github.com/FactoryOfTheFuture/youBot.git`
 
 7. make the workspace:  
-`catkin_make`
+`$ catkin_make`
 
 8. install ros packages  
-`sudo apt-get install ros-indigo-hokuyo-node`
+`$ sudo apt-get install ros-indigo-hokuyo-node`  
+`$ sudo apt-get install ros-indigo-gmapping`  
+`$ sudo apt-get install ros-indigo-teleop-twist-joy`  
+`$ sudo apt-get install ros-indigo-joy`
+
 
 9. to install laser scanners follow this [Link](http://wiki.ros.org/hokuyo_node/Tutorials/UsingTheHokuyoNode)
 
