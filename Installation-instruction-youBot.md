@@ -54,6 +54,6 @@ error:
 log file: /home/youbot/.ros/log/fb885590-96b7-11e6-9a8d-000cf65bbacf/youbot_driver-1*.log
 `  
 fix:
-1. check if emergency stop is pressed.
+1. check if emergency stop is pressed.  
 2. run this command:    
 `$ sudo ldconfig /opt/ros/indigo/lib`
