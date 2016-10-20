@@ -69,7 +69,7 @@ To startup the arm the following sequence must be done:
 4. Start youbot arm interface  
 `$ rosrun youbot_driver_ros_interface youbot_arm_test`
 
-## Inverse Arm Kinematics
+### Inverse Arm Kinematics
 
 To startup the arm the following sequence must be done:
 
