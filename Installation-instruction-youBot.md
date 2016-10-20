@@ -49,11 +49,11 @@ This installation instruction only applies for the youBot.
 
 # Troubleshooting
 
-error:   
+**error: **  
 `[youbot_driver-1] process has died [pid 5173, exit code 127, cmd /opt/ros/indigo/lib/youbot_driver_ros_interface/youbot_driver_ros_interface base/joint_states:=/joint_states arm_1/joint_states:=/joint_states __name:=youbot_driver __log:=/home/youbot/.ros/log/fb885590-96b7-11e6-9a8d-000cf65bbacf/youbot_driver-1.log].
 log file: /home/youbot/.ros/log/fb885590-96b7-11e6-9a8d-000cf65bbacf/youbot_driver-1*.log
 `  
-fix:
-1. check if emergency stop is pressed.  
+**fix:**  
+1. check if emergency stop is pressed.    
 2. run this command:    
 `$ sudo ldconfig /opt/ros/indigo/lib`
