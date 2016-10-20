@@ -26,7 +26,10 @@ This installation instruction only applies for the youBot.
 `$ sudo apt-get install ros-indigo-hokuyo-node`  
 `$ sudo apt-get install ros-indigo-gmapping`  
 `$ sudo apt-get install ros-indigo-teleop-twist-joy`  
-`$ sudo apt-get install ros-indigo-joy`
+`$ sudo apt-get install ros-indigo-joy`  
+`$ sudo apt-get install ros-indigo-ps3joy`  
+`$ sudo apt-get install ros-indigo-map-server`
+
 
 
 9. to install laser scanners follow this [Link](http://wiki.ros.org/hokuyo_node/Tutorials/UsingTheHokuyoNode)
