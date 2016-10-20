@@ -100,5 +100,5 @@ To startup the arm the following sequence must be done:
 
 2. drive robot with teleop
 
-3. save the map with:  (youbot_bringup/maps is the prefered directory)
+3. save the map with:  (youbot_bringup/maps is the prefered directory) [Info](http://wiki.ros.org/map_server)  
 `$ rosrun map_server map_saver -f mymap`
