@@ -1,0 +1,7 @@
+# Solidworks CAD to URDF
+
+To convert the 3D model from Solidworks the [sw_urdf_exporter](http://wiki.ros.org/sw_urdf_exporter) is used.
+
+# Youbot_description
+
+Inside the Youbot_description package ([source](https://github.com/mas-group/youbot_description)) found in this repository there is a mesh added (generated with sw_urdf_exporter) 
