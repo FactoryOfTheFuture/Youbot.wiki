@@ -44,6 +44,10 @@ This installation instruction only applies for the youBot.
 
 13. install ps3 controller follow this [Link](http://wiki.ros.org/ps3joy?distro=indigo)
 
+14. copy from bringup package the rc.local file to /etc/rc.local
+
+15. copy udev rules
+
 
 ***
 
