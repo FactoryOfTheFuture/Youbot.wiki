@@ -48,6 +48,20 @@ This installation instruction only applies for the youBot.
 
 15. copy udev rules
 
+## Install find object 2d
+
+1. install libopencv Non free
+
+`$ sudo add-apt-repository --yes ppa:xqms/opencv-nonfree`  
+`$ sudo apt-get update`    
+`$ sudo apt-get install libopencv-nonfree-dev`    
+
+2. clone repository
+
+`# Install ROS Groovy/Hydro/Indigo/Jade (catkin build):`    
+`$ cd ~/catkin_ws`  
+`$ git clone https://github.com/introlab/find-object.git src/find_object_2d`    
+`$ catkin_make`
 
 ***
 
