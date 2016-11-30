@@ -28,7 +28,7 @@ This installation instruction only applies for the youBot.
 `$ sudo apt-get install ros-indigo-teleop-twist-joy`  
 `$ sudo apt-get install ros-indigo-joy`    
 `$ sudo apt-get install ros-indigo-map-server`  
-`$ sudo apt-get install ros-indigo-dynamixel-motor`
+`$ sudo apt-get install ros-indigo-dynamixel-motor`  
 `$ sudo pip install ds4drv`
 
 
