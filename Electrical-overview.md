@@ -1,0 +1,3 @@
+hier is allemaal mooi enzo...  
+  
+![Electrical overview](https://github.com/FactoryOfTheFuture/Technical_drawings/blob/master/overview%20electrical.jpg)

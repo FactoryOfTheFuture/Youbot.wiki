@@ -1,3 +1,0 @@
-hier is allemaal mooi enzo...  
-  
-![Electrical overview](Technical_drawings/overview electrical.jpg)
