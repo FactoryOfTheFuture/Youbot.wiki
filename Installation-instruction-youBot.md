@@ -77,10 +77,11 @@ log file: /home/youbot/.ros/log/fb885590-96b7-11e6-9a8d-000cf65bbacf/youbot_driv
 2. run this command:    
 `$ sudo ldconfig /opt/ros/indigo/lib`
 
-**error with smach viewer in ros indigo**
+**error with smach viewer in ros indigo**  
 `Exception in thread Thread-6:
 Traceback (most recent call last):
   File "/usr/lib/python2.7/threading.py", line 810, in __bootstrap_inner
     self.run()
-`
-[Link](http://answers.ros.org/question/186955/smach_viewer-does-not-work-in-indigo/)
+`  
+
+Solution: [Link](http://answers.ros.org/question/186955/smach_viewer-does-not-work-in-indigo/)
