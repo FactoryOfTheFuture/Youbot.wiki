@@ -1,3 +1,3 @@
-There are a lot of components that work on 12V. Therefore a 
-  
+There are a lot of components that work on 12V. Therefore a converter is installed to convert 24V to 12V. From the base of the KUKA youbot there are two 24V outputs. One is connected to the arm and one is connected to the converter. In the overview below the component overview is shown. In blue it is represented how the communication of the components is ongoing.  
+
 ![Electrical overview](https://github.com/FactoryOfTheFuture/Technical_drawings/blob/master/overview%20electrical.jpg)
