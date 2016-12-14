@@ -9,6 +9,7 @@ With an eye on the possibility of a jetson or other embedded computer, there is 
 Information about the connection of the safe stop can be found with the following link:
 http://www.youbot-store.com/wiki/index.php/Soft_Stop  
 
+The servomotor of the gripper is even with the emergency stop pressed still enabled and working. This is because the emergency stop will not turn of the 24 or 12 Volt. To still ensure the safety when the gripper is closing, the maximum torque of the servomotor is downgraded to 30% of the maximum torque. This makes a maximum torque of ... Nm. If a finger or hand is inside the gripper a maximum force of ... N can be applied. This is low enough to ensure no harm to the hand, finger or other limbs of the body.  
 
 Below is a figure how the emergency stop with normally closed breakers is connected to the safe stop connection on the arm and the motor controller. The line collers represents the coller of the cables. 
 ![emergency stop circuit](https://github.com/FactoryOfTheFuture/Technical_drawings/blob/master/emergency%20electric%20circuit.jpg)
