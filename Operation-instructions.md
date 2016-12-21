@@ -1,12 +1,16 @@
 # Startup the youBot:
 
-1. Connect the battery or wall charger to the youBot and set the YouBot in [embryo position](http://www.youbot-store.com/wiki/index.php/Move_the_arm_in_startup_(embryo)_position)
+1. Connect the battery and/or wall charger to the youBot and set the YouBot in [embryo position](http://www.youbot-store.com/wiki/index.php/Move_the_arm_in_startup_(embryo)_position)
 
 2. Press the on/off button untill the youBot starts.
 
 3. Press the on/off button for approx 2 sec untill the message pc is on appears, then release the button.
 
 4. Press the on/off button for approx 5 sec untill the message motors is on appears, then release the button.
+
+5. Press the on/off button on the robot arm (red = off, green = on).
+
+6. Start the bringup launch file.
 
 ***
 # Bringup launchfile 
