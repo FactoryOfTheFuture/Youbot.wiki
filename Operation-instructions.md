@@ -98,7 +98,7 @@ To startup the arm the following sequence must be done:
 
 1. run bringup file with parameters mapping:=true youbot:=true
 
-2. drive robot with teleop
+2. drive robot with teleop or ps4 controller
 
-3. save the map with:  (youbot_bringup/maps is the prefered directory) [Info](http://wiki.ros.org/map_server)  
-`$ rosrun map_server map_saver -f mymap`
+3. save the map with:  (youbot_bringup/maps is the prefered directory($roscd youbot_bringup $cd maps) [Info](http://wiki.ros.org/map_server)  
+`$ rosrun map_server map_saver -f map`
