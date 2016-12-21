@@ -40,24 +40,7 @@ There are serveral argument which can be added to this command e.g.
 
 `$ roslaunch youbot_bringup bringup.launch sim:=true`
 
-The following options are available at this moment:
-
-`````
-<!-- define argument, use example: roslaunch .... bringup.launch sim:=true -->
-	<arg name="sim" default="true"/>
-	<arg name="arm" default="true"/>
-	<arg name="laser" default="false"/>
-	
-	<!-- teleop -->
-	<arg name="teleop" default="true"/>
-	<arg name="keyboard" default="true"/>
-	<arg name="ps3" default="false"/>
-	<arg name="arm_teleop" default="false"/>
-
-	<!-- visual = start rviz -->
-	<arg name="visual" default="true"/>
-	<arg name="rvizconfig" default="$(find youbot_bringup)/rviz/urdf.rviz" />
-`````
+See [brinup.launch](https://github.com/FactoryOfTheFuture/Youbot/blob/master/youbot_bringup/launch/bringup.launch) for available arguments
 
 
 ***
