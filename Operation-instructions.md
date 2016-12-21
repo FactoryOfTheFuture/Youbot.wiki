@@ -99,7 +99,7 @@ To startup the arm the following sequence must be done:
 1. run bringup file with parameters:  
 `$ roslaunch youbot_bringup bringup.launch mapping:=true youbot:=true`
 
-2. drive robot with teleop or ps4 controller (visualize on remote laptop with Rviz)
+2. drive robot with teleop or ps4 controller (visualize map on remote laptop with Rviz)
 
 3. when finished, save the map  [Info](http://wiki.ros.org/map_server):   
 `$ roscd youbot_bringup`   
