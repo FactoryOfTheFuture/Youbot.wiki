@@ -10,7 +10,24 @@
 
 5. Press the on/off button on the robot arm (red = off, green = on).
 
-6. Start the bringup launch file.
+6. Connect to Youbot.
+
+7. Start the bringup launch file when PC is boot up.
+
+***
+# Connect to Youbot
+
+There are two options to connect, via SSH or Remote Desktop.  
+For windows is [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) preferred, in Linux or MacOS SSH is build in to the terminal.
+
+1. login SSH
+`ssh youbot@[youbot ip adress] (e.g. $ ssh youbot@172.16.0.2)` 
+
+2. enter password and press enter.
+
+For Remote Desktop the Remina Remote Desktop client is preferred (Linux Ubuntu)
+
+1. make vnc profile with same ip and login as with SSH.
 
 ***
 # Bringup launchfile 
